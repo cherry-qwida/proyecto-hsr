@@ -1,0 +1,13 @@
+{
+    "name": "honkai-star-rail",
+    "version": "1.0.0",
+    "description": "Sitio web de Honkai Star Rail",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node server.js"
+    },
+    "dependencies": {
+        "express": "^4.21.2"
+    }
+}
